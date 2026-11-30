@@ -1,0 +1,980 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title> Alpine Ascents | Mountain Escapes | Techniques & Equipment</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* BASIC SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --sage: #879b7e;
+    --dark: #40583f;
+    --deep: #293e30;
+    --light: #c4d0b9;
+    --cream: #f5f1e6;
+    --text: #354735;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* HEADER */
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: transparent;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 5px;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.logo span {
+    display: block;
+    font-size: 9px;
+    text-align: center;
+    letter-spacing: 5px;
+    margin-top: 4px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 11px;
+    font-weight: 400;
+    padding-bottom: 9px;
+    border-bottom: none;
+    transition: .3s;
+    white-space: nowrap;
+}
+
+nav a:hover,
+nav a.active {
+    border-bottom: none;
+    color: #dce8d3;
+}
+
+.plan-btn {
+    text-decoration: none;
+    color: white;
+    border: 1px solid white;
+    padding: 13px 22px;
+    border-radius: 30px;
+    font-size: 10px;
+    white-space: nowrap;
+    transition: .3s;
+}
+
+.plan-btn:hover {
+    background: var(--sage);
+    border-color: var(--sage);
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 590px;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(41, 62, 48, .85),
+        rgba(41, 62, 48, .18)
+    ),
+    url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=2000&q=90');
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    padding: 140px 9% 65px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 720px;
+}
+
+.hero-label {
+    color: #dce8d3;
+    letter-spacing: 5px;
+    font-size: 11px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 6vw, 75px);
+    font-weight: 400;
+    line-height: 1.08;
+    margin: 20px 0;
+}
+
+.hero p {
+    font-size: 14px;
+    line-height: 2;
+    max-width: 510px;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    text-decoration: none;
+    color: white;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.arrow-circle {
+    width: 42px;
+    height: 42px;
+    border: 1px solid white;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    transition: .3s;
+}
+
+.hero-btn:hover .arrow-circle {
+    background: var(--sage);
+    transform: translateY(4px);
+}
+
+/* COMMON */
+
+.section-label {
+    color: var(--dark);
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+/* TECHNIQUES SECTION */
+
+.techniques {
+    background: #e9eddf;
+    padding: 80px 6%;
+
+    display: grid;
+    grid-template-columns: 1.2fr repeat(3, 1fr);
+    align-items: center;
+    gap: 22px;
+}
+
+.tech-intro h2 {
+    font-size: 35px;
+    line-height: 1.2;
+    margin: 17px 0;
+    color: var(--dark);
+}
+
+.tech-intro p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #536650;
+    margin-bottom: 25px;
+}
+
+.green-btn {
+    display: inline-block;
+    background: var(--dark);
+    color: white;
+    text-decoration: none;
+    padding: 13px 24px;
+    border-radius: 30px;
+    font-size: 11px;
+    transition: .3s;
+}
+
+.green-btn:hover {
+    background: var(--deep);
+    transform: translateY(-3px);
+}
+
+/* TECH CARDS */
+
+.tech-card {
+    background: var(--cream);
+    border: 1px solid #a8b99c;
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    transition: .4s;
+}
+
+.tech-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px #263b2b25;
+}
+
+.tech-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.tech-content {
+    padding: 17px 12px;
+}
+
+.tech-icon {
+    width: 47px;
+    height: 47px;
+    background: var(--dark);
+    color: white;
+    border: 4px solid var(--cream);
+    border-radius: 50%;
+    margin: -42px auto 12px;
+    position: relative;
+    display: grid;
+    place-items: center;
+    font-size: 20px;
+}
+
+.tech-card h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.tech-card p {
+    color: #536650;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+/* EQUIPMENT SECTION */
+
+.equipment {
+    background: var(--sage);
+    padding: 75px 6%;
+
+    display: grid;
+    grid-template-columns: 1.1fr 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+.equipment-img img {
+    width: 100%;
+    height: 295px;
+    object-fit: cover;
+    border-radius: 16px;
+    border: 2px solid #e9eddf;
+}
+
+.equipment-info .section-label {
+    color: #f5f1e6;
+}
+
+.equipment-info h2 {
+    font-size: 35px;
+    line-height: 1.2;
+    margin: 16px 0;
+    color: white;
+}
+
+.equipment-info p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #f5f1e6;
+    margin-bottom: 25px;
+}
+
+/* GEAR GRID */
+
+.gear-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px 10px;
+    text-align: center;
+}
+
+.gear-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+}
+
+.gear-icon {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: var(--cream);
+    color: var(--dark);
+    display: grid;
+    place-items: center;
+    font-size: 28px;
+    transition: .3s;
+}
+
+.gear-icon:hover {
+    background: var(--dark);
+    color: white;
+    transform: scale(1.1);
+}
+
+.gear-item p {
+    color: white;
+    font-size: 10px;
+}
+
+/* EXPERT TIPS */
+
+.tips {
+    background: #e9eddf;
+    padding: 80px 6%;
+
+    display: grid;
+    grid-template-columns: 1.2fr repeat(3, 1fr);
+    align-items: center;
+    gap: 22px;
+}
+
+.tips-intro .section-label {
+    color: var(--dark);
+}
+
+.tips-intro h2 {
+    font-size: 34px;
+    color: var(--dark);
+    line-height: 1.2;
+    margin: 17px 0;
+}
+
+.tips-intro p {
+    color: #536650;
+    font-size: 12px;
+    line-height: 1.9;
+    margin-bottom: 24px;
+}
+
+/* TIP CARDS */
+
+.tip-card {
+    background: var(--cream);
+    border: 1px solid #a8b99c;
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    transition: .3s;
+}
+
+.tip-card:hover {
+    transform: translateY(-7px);
+}
+
+.tip-card img {
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+}
+
+.tip-content {
+    padding: 17px 12px;
+}
+
+.tip-content h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.tip-content p {
+    font-size: 11px;
+    color: #536650;
+    line-height: 1.8;
+}
+
+/* CALL TO ACTION */
+
+.cta {
+    margin: 35px 5%;
+    min-height: 210px;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(41, 62, 48, .88),
+        rgba(41, 62, 48, .25)
+    ),
+    url('https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1600&q=85');
+
+    background-size: cover;
+    background-position: center;
+
+    border-radius: 17px;
+    padding: 40px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    color: white;
+}
+
+.cta h2 {
+    font-size: 39px;
+    margin-bottom: 12px;
+}
+
+.cta p {
+    font-size: 13px;
+    font-style: italic;
+}
+
+.cta .green-btn {
+    background: var(--cream);
+    color: var(--dark);
+}
+
+.cta .green-btn:hover {
+    background: var(--light);
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--deep);
+    color: var(--cream);
+    padding: 45px 6% 20px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding-bottom: 28px;
+}
+
+.footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    letter-spacing: 4px;
+}
+
+.footer-logo span {
+    display: block;
+    font-family: Poppins;
+    font-size: 9px;
+    letter-spacing: 5px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 11px;
+    transition: .3s;
+}
+
+.footer-links a:hover {
+    color: var(--light);
+}
+
+.social {
+    display: flex;
+    gap: 12px;
+}
+
+.social a {
+    width: 34px;
+    height: 34px;
+    background: var(--cream);
+    color: var(--dark);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #82977e;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    color: #e2eadc;
+    font-size: 11px;
+}
+
+/* TABLET RESPONSIVE */
+
+@media(max-width: 1050px) {
+
+    header {
+        padding: 22px 4%;
+    }
+
+    nav {
+        gap: 13px;
+    }
+
+    .techniques,
+    .tips {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .equipment {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .gear-grid {
+        grid-column: span 2;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 650px) {
+
+    header {
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        gap: 17px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    nav {
+        width: 100%;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    .plan-btn {
+        display: none;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 180px 6% 60px;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero p {
+        font-size: 12px;
+    }
+
+    .techniques,
+    .tips {
+        grid-template-columns: 1fr;
+        padding: 50px 6%;
+    }
+
+    .tech-intro h2,
+    .tips-intro h2 {
+        font-size: 30px;
+    }
+
+    .tech-card img {
+        height: 210px;
+    }
+
+    .equipment {
+        grid-template-columns: 1fr;
+        padding: 50px 6%;
+    }
+
+    .equipment-img img {
+        height: 240px;
+    }
+
+    .gear-grid {
+        grid-column: auto;
+    }
+
+    .cta {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px;
+    }
+
+    .cta h2 {
+        font-size: 29px;
+    }
+
+    .footer-top,
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo">
+        ▲  Alpine Ascents
+        <span><small>MOUNTAIN ESCAPES</small></span>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About us</a>
+        <a href="typeand style.html" class="active">Type & Styles</a>
+        <a href="technique.html">Techniques & Equipment</a>
+        <a href="gallery.html">Gallery</a>
+    </nav>
+
+    <a href="contact.html" class="plan-btn">
+        Plan Your Escape ↗
+    </a>
+
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="hero-label">
+            EXPLORE THE MOUNTAINS
+        </span>
+
+        <h1>
+            Master the Skills.<br>
+            Gear Up for Adventure.
+        </h1>
+
+        <p>
+            Discover essential mountaineering techniques,
+            explore professional equipment and prepare
+            yourself for unforgettable mountain adventures.
+        </p>
+
+        <a href="#techniques" class="hero-btn">
+            <span class="arrow-circle">↓</span>
+            EXPLORE OUR GUIDE
+        </a>
+
+    </div>
+
+</section>
+
+<!-- TECHNIQUES SECTION -->
+
+<section class="techniques" id="techniques">
+
+    <div class="tech-intro">
+
+        <span class="section-label">
+            ⛰ &nbsp; OUR TECHNIQUES
+        </span>
+
+        <h2>
+            Essential Mountaineering Techniques
+        </h2>
+
+        <p>
+            Build your skills with proven techniques
+            that help you stay prepared, confident
+            and safe on every mountain adventure.
+        </p>
+
+        <a href="#tips" class="green-btn">
+            Learn More →
+        </a>
+
+    </div>
+
+    <div class="tech-card">
+
+        <img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=700&q=85" alt="Mountain climbing">
+
+        <div class="tech-content">
+            <div class="tech-icon">♟</div>
+            <h3>Climbing Techniques</h3>
+            <p>Learn safe and effective climbing methods.</p>
+        </div>
+
+    </div>
+
+    <div class="tech-card">
+
+        <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=700&q=85" alt="Mountain trekking">
+
+        <div class="tech-content">
+            <div class="tech-icon">♧</div>
+            <h3>Trekking Skills</h3>
+            <p>Improve your trekking skills for every terrain.</p>
+        </div>
+
+    </div>
+
+    <div class="tech-card">
+
+        <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=700&q=85" alt="Mountain camping">
+
+        <div class="tech-content">
+            <div class="tech-icon">⌂</div>
+            <h3>Camping Basics</h3>
+            <p>Master the essentials of a comfortable camp.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EQUIPMENT SECTION -->
+
+<section class="equipment" id="equipment">
+
+    <div class="equipment-img">
+
+        <img src="https://images.unsplash.com/photo-1622260614153-03223fb72052?auto=format&fit=crop&w=900&q=85" alt="Mountaineering equipment">
+
+    </div>
+
+    <div class="equipment-info">
+
+        <span class="section-label">
+            ⛰ &nbsp; OUR EQUIPMENT
+        </span>
+
+        <h2>
+            The Right Gear for the Great Outdoors
+        </h2>
+
+        <p>
+            Equip yourself with reliable and high-quality
+            equipment for a safer and more enjoyable
+            outdoor adventure.
+        </p>
+
+        <a href="#tips" class="green-btn">
+            View Equipment →
+        </a>
+
+    </div>
+
+    <div class="gear-grid">
+
+        <div class="gear-item">
+            <div class="gear-icon">🎒</div>
+            <p>Backpacks</p>
+        </div>
+
+        <div class="gear-item">
+            <div class="gear-icon">🥾</div>
+            <p>Trekking Boots</p>
+        </div>
+
+        <div class="gear-item">
+            <div class="gear-icon">🪢</div>
+            <p>Ropes</p>
+        </div>
+
+        <div class="gear-item">
+            <div class="gear-icon">🧭</div>
+            <p>Navigation Tools</p>
+        </div>
+
+        <div class="gear-item">
+            <div class="gear-icon">🧥</div>
+            <p>Outdoor Clothing</p>
+        </div>
+
+        <div class="gear-item">
+            <div class="gear-icon">⛺</div>
+            <p>Tents & Shelters</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EXPERT TIPS SECTION -->
+
+<section class="tips" id="tips">
+
+    <div class="tips-intro">
+
+        <span class="section-label">
+            ⛰ &nbsp; PRO TIPS
+        </span>
+
+        <h2>
+            Expert Tips for Your Next Adventure
+        </h2>
+
+        <p>
+            Follow these essential tips to plan better,
+            stay safer and enjoy your mountain journey.
+        </p>
+
+        <a href="#contact" class="green-btn">
+            Read More Tips →
+        </a>
+
+    </div>
+
+    <div class="tip-card">
+
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=85" alt="Mountain route">
+
+        <div class="tip-content">
+            <h3>Plan Your Route</h3>
+            <p>Know your destination and plan ahead.</p>
+        </div>
+
+    </div>
+
+    <div class="tip-card">
+
+        <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=700&q=85" alt="Hiking preparation">
+
+        <div class="tip-content">
+            <h3>Check Your Gear</h3>
+            <p>Make sure your equipment is in top shape.</p>
+        </div>
+
+    </div>
+
+    <div class="tip-card">
+
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=85" alt="Nature adventure">
+
+        <div class="tip-content">
+            <h3>Stay Hydrated</h3>
+            <p>Keep enough drinking water with you.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CALL TO ACTION -->
+
+<section class="cta" id="contact">
+
+    <div>
+        <h2>Gear Up & Explore More</h2>
+        <p>Be prepared, stay safe, and enjoy the journey.</p>
+    </div>
+
+    <a href="contact.html" class="green-btn">
+        Get Started →
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-top">
+
+        <div class="footer-logo">
+            ▲ NORTH
+            <span>OUTDOORS</span>
+        </div>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About US</a>
+             <a href="typeand style.html">Types & Styles</a>
+            <a href="technique.html">Techniques</a>
+            <a href="gallery.html">Gallery</a>
+           
+
+        </div>
+
+        <div class="social">
+            <a href="#">f</a>
+            <a href="#">◎</a>
+            <a href="#">▶</a>
+            <a href="#">♥</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2025 North Outdoors. All Rights Reserved.
+        </p>
+
+        <p>
+            Explore • Respect • Preserve
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

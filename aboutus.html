@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About &amp; History — Alpine Ascents | Mountain Escapes</title>
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Palette: Sage Green & Warm Cream -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            sage: {
+              950: '#1D2923',
+              900: '#2A3B32',
+              800: '#3E5649',
+              700: '#4F6B5B',
+              500: '#7D9587',
+              400: '#97AEA0',
+              200: '#D6E0D8',
+              100: '#EBF0EC',
+            },
+            cream: {
+              50: '#FBF8F3',
+              100: '#F5EFE6',
+              200: '#E9DFCE',
+              300: '#D9CBB4',
+            }
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+          },
+          boxShadow: {
+            'soft': '0 20px 50px -12px rgba(29, 41, 35, 0.14)',
+            'cream-glow': '0 24px 60px -15px rgba(29, 41, 35, 0.22)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #F5EFE6;
+      color: #1D2923;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    /* Timeline transition */
+    .timeline-content-fade {
+      animation: fadeSlide 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes fadeSlide {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Hide scrollbar for mobile timeline tabs */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-sage-800 selection:text-cream-100">
+
+  <!-- ==================== 1. TRANSPARENT EDITORIAL NAVBAR ==================== -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-transparent border-b border-transparent">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-10 py-5 sm:py-6 flex items-center justify-between gap-6">
+      
+      <!-- Left Brand Lockup: Solid Cream Double-Peak Icon + ALPINE ASCENTS / MOUNTAIN ESCAPES -->
+      <a href="#top" class="flex flex-col items-start group focus:outline-none">
+        <div class="flex items-center gap-3">
+          <svg class="w-7 h-5 sm:w-8 sm:h-6 text-cream-100 shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 36 26" fill="currentColor" aria-hidden="true">
+            <circle cx="27.5" cy="5.5" r="3" />
+            <path d="M1.5 23.5L11.2 7.8C12.1 6.4 14.1 6.4 15 7.8L19.6 15.2L22.6 11.4C23.5 10.3 25.2 10.3 26.1 11.5L34.5 23.5C35.1 24.4 34.5 25.5 33.4 25.5H2.6C1.5 25.5 0.9 24.4 1.5 23.5Z" />
+          </svg>
+          <span class="font-sans text-base sm:text-xl font-medium uppercase tracking-[0.28em] text-cream-100 leading-none">
+            ALPINE ASCENTS
+          </span>
+        </div>
+        <span class="font-sans text-[9px] sm:text-[10px] font-normal uppercase tracking-[0.38em] text-cream-200/85 mt-1.5 pl-0.5">
+          MOUNTAIN ESCAPES
+        </span>
+      </a>
+
+      <!-- Center Clean Horizontal Navigation Links -->
+      <div class="hidden lg:flex items-center gap-7 xl:gap-9">
+        <a href="index.html" class="relative py-1.5 text-sm font-normal text-cream-100/80 hover:text-cream-100 transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1.5px] after:w-0 hover:after:w-full after:bg-cream-100 after:transition-all after:duration-300">
+          Home
+        </a>
+        <a href="aboutus.html" class="relative py-1.5 text-sm font-medium text-cream-100 border-b-[1.5px] border-cream-100">
+          About US 
+        </a>
+        <a href="typeand style.html" class="relative py-1.5 text-sm font-normal text-cream-100/80 hover:text-cream-100 transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1.5px] after:w-0 hover:after:w-full after:bg-cream-100 after:transition-all after:duration-300">
+         type and style
+        </a>
+        <a href="technique.html" class="relative py-1.5 text-sm font-normal text-cream-100/80 hover:text-cream-100 transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1.5px] after:w-0 hover:after:w-full after:bg-cream-100 after:transition-all after:duration-300">
+          Techniques & Equipment
+        </a>
+        <a href="gallery.html" class="relative py-1.5 text-sm font-normal text-cream-100/80 hover:text-cream-100 transition-colors after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1.5px] after:w-0 hover:after:w-full after:bg-cream-100 after:transition-all after:duration-300">
+          Gallery
+        </a>
+      </div>
+
+      <!-- Right Outline Pill CTA ("Plan Your Escape ↗") + Mobile Menu Toggle -->
+      <div class="flex items-center gap-3">
+        <button onclick="openBookingModal()" class="inline-flex items-center gap-2 px-5 sm:px-7 py-2.5 sm:py-3 rounded-full bg-transparent hover:bg-cream-100/15 border border-cream-100/75 hover:border-cream-100 text-cream-100 text-xs sm:text-sm font-normal tracking-wide transition-all duration-300 active:scale-95">
+          <span>Plan Your Escape</span>
+          <span aria-hidden="true" class="text-xs sm:text-sm leading-none">↗</span>
+        </button>
+
+        <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-full border border-cream-100/35 text-cream-100 hover:bg-cream-100/15 transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden mx-4 sm:mx-8 mt-1 rounded-3xl bg-sage-950/95 backdrop-blur-xl border border-cream-100/20 p-5 shadow-2xl">
+      <div class="flex flex-col space-y-2">
+        <a href="#top" onclick="closeMobileMenu()" class="px-4 py-3 rounded-2xl text-sm text-cream-100/80 hover:bg-cream-100/10 hover:text-cream-100">Home</a>
+        <a href="#top" onclick="closeMobileMenu()" class="px-4 py-3 rounded-2xl text-sm font-medium bg-cream-100/15 text-cream-100 border-l-2 border-cream-100">About &amp; History</a>
+        <a href="#vision-mission" onclick="closeMobileMenu()" class="px-4 py-3 rounded-2xl text-sm text-cream-100/80 hover:bg-cream-100/10 hover:text-cream-100">Vision &amp; Mission</a>
+        <a href="#core-pillars" onclick="closeMobileMenu()" class="px-4 py-3 rounded-2xl text-sm text-cream-100/80 hover:bg-cream-100/10 hover:text-cream-100">Core Pillars</a>
+        <a href="#history" onclick="closeMobileMenu()" class="px-4 py-3 rounded-2xl text-sm text-cream-100/80 hover:bg-cream-100/10 hover:text-cream-100">Our History</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 2. HERO SECTION ==================== -->
+  <section id="top" class="relative min-h-[88vh] flex flex-col justify-between pt-32 pb-12 px-4 sm:px-8 overflow-hidden bg-sage-950">
+    <!-- Full-Bleed Alpine Cabin Background with Rich Sage Overlay -->
+    <div class="absolute inset-0 z-0">
+      <img
+        src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=2000&q=85"
+        onerror="this.src='https://placehold.co/1920x1080/1D2923/F5EFE6?text=Alpine+Ascents+Sanctuary'"
+        alt="Luxury A-frame timber cabin surrounded by misty alpine peaks"
+        class="w-full h-full object-cover object-center"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-sage-950/92 via-sage-900/75 to-sage-950/50"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-sage-950 via-transparent to-sage-950/60"></div>
+    </div>
+
+    <!-- Hero Headline & Subcopy -->
+    <div class="relative z-10 max-w-7xl mx-auto w-full my-auto pt-8 pb-12">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-cream-100/10 backdrop-blur-md border border-cream-100/20 mb-6">
+          <span class="w-1.5 h-1.5 rounded-full bg-sage-500"></span>
+          <span class="text-[11px] font-medium uppercase tracking-[0.26em] text-cream-200">About Us &amp; Heritage</span>
+        </div>
+
+        <h1 class="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-[5.15rem] font-normal text-cream-100 leading-[1.05] tracking-tight mb-6">
+          Where Nature Meets Luxury<br />
+          <span class="italic font-normal text-cream-200">— Our Story &amp; Heritage</span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-cream-200/85 font-light leading-relaxed max-w-xl mb-9">
+          Since 2012, Alpine Ascents has curated architectural sanctuaries where warm timber craftsmanship meets untouched mountain wilderness and mirror-still lakesides.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="#vision-mission" class="inline-flex items-center gap-3 px-6 py-3.5 rounded-full bg-cream-100 text-sage-950 font-medium text-sm hover:bg-cream-200 transition shadow-lg">
+            <span>Our Vision &amp; Mission</span>
+            <span class="w-6 h-6 rounded-full bg-sage-950 text-cream-100 flex items-center justify-center text-xs">↓</span>
+          </a>
+          <a href="#history" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-sage-900/65 backdrop-blur-md border border-cream-100/25 text-cream-100 text-sm hover:bg-sage-800/80 transition">
+            <span>Explore Our History</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Glassmorphic Sage Strip with 4 Key Metrics -->
+    <div class="relative z-10 max-w-7xl mx-auto w-full">
+      <div class="rounded-3xl bg-sage-900/60 backdrop-blur-xl border border-cream-100/15 px-6 sm:px-10 py-6 grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+        <!-- Metric 1 -->
+        <div class="flex items-start gap-3.5">
+          <div class="p-2.5 rounded-2xl bg-cream-100/10 text-cream-200 shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+            </svg>
+          </div>
+          <div>
+            <p class="font-serif text-3xl sm:text-4xl text-cream-100 leading-none">120+</p>
+            <p class="text-xs text-sage-200/80 mt-1.5">Unique Sanctuaries</p>
+          </div>
+        </div>
+
+        <!-- Metric 2 -->
+        <div class="flex items-start gap-3.5">
+          <div class="p-2.5 rounded-2xl bg-cream-100/10 text-cream-200 shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+          </div>
+          <div>
+            <p class="font-serif text-3xl sm:text-4xl text-cream-100 leading-none">25K+</p>
+            <p class="text-xs text-sage-200/80 mt-1.5">Happy Guests</p>
+          </div>
+        </div>
+
+        <!-- Metric 3 -->
+        <div class="flex items-start gap-3.5">
+          <div class="p-2.5 rounded-2xl bg-cream-100/10 text-cream-200 shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
+            </svg>
+          </div>
+          <div>
+            <p class="font-serif text-3xl sm:text-4xl text-cream-100 leading-none">4.9</p>
+            <p class="text-xs text-sage-200/80 mt-1.5">Guest Rating</p>
+          </div>
+        </div>
+
+        <!-- Metric 4 -->
+        <div class="flex items-start gap-3.5">
+          <div class="p-2.5 rounded-2xl bg-cream-100/10 text-cream-200 shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <div>
+            <p class="font-serif text-3xl sm:text-4xl text-cream-100 leading-none">14 Yrs</p>
+            <p class="text-xs text-sage-200/80 mt-1.5">Alpine Heritage</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. OUR VISION & OUR MISSION CARDS (DIRECTLY BELOW HERO) ==================== -->
+  <section id="vision-mission" class="bg-cream-100 text-sage-950 py-20 sm:py-28 px-4 sm:px-8 border-b border-sage-900/10">
+    <div class="max-w-7xl mx-auto">
+      
+      <!-- Section Header -->
+      <div class="max-w-3xl mb-12 sm:mb-16">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="text-[11px] font-semibold uppercase tracking-[0.26em] text-sage-800">Guiding Purpose</span>
+          <span class="h-px w-12 bg-sage-800/40"></span>
+        </div>
+        <h2 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-sage-950 leading-[1.1]">
+          Our Vision &amp; Our Mission
+        </h2>
+        <p class="text-sage-900/80 text-sm sm:text-base font-light leading-relaxed mt-4">
+          Every timber beam, glass gable, and forested acre we steward is anchored by two enduring commitments: regenerative architecture and unhurried alpine hospitality.
+        </p>
+      </div>
+
+      <!-- Two-Column Side-by-Side Large Editorial Cards -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+        
+        <!-- CARD 1: OUR VISION (Warm Cream #F5EFE6 Card, Deep Sage #1D2923 Text) -->
+        <article class="group rounded-3xl bg-cream-50 text-sage-950 p-8 sm:p-11 lg:p-12 shadow-soft border border-sage-900/15 hover:border-sage-800/40 transition-all duration-500 hover:-translate-y-1.5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-4 mb-8">
+              <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-sage-950/10 text-sage-900">
+                <span class="w-1.5 h-1.5 rounded-full bg-sage-800"></span>
+                <span class="text-[11px] font-semibold uppercase tracking-[0.24em]">01 • Future Horizon</span>
+              </div>
+              <!-- Custom SVG Horizon / Compass Icon Badge -->
+              <div class="w-13 h-13 p-3 rounded-2xl bg-sage-950 text-cream-100 flex items-center justify-center transition-transform duration-500 group-hover:scale-105 group-hover:rotate-3">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="9" />
+                  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+                </svg>
+              </div>
+            </div>
+
+            <span class="text-xs font-semibold uppercase tracking-[0.22em] text-sage-700 block mb-2">Our Vision</span>
+            <h3 class="font-serif text-3xl sm:text-4xl lg:text-[2.7rem] font-medium text-sage-950 leading-[1.12] mb-5">
+              The World’s Most Trusted Regenerative Alpine Sanctuary Network by 2030
+            </h3>
+
+            <p class="text-sage-900/85 text-sm sm:text-base font-light leading-relaxed mb-8">
+              We envision a future where luxury mountain travel actively heals the ecosystems it inhabits—proving that intimate architectural beauty, off-grid clean energy, and wild watershed preservation can thrive side by side across every alpine range.
+            </p>
+          </div>
+
+          <!-- Two Structured Metric / Highlight Badges -->
+          <div class="pt-6 border-t border-sage-950/12 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="rounded-2xl bg-cream-200/80 border border-sage-900/10 p-4">
+              <span class="text-[10px] font-semibold uppercase tracking-[0.2em] text-sage-700 block">Clean Micro-Grids</span>
+              <p class="font-serif text-xl sm:text-2xl font-semibold text-sage-950 mt-1">100% Net-Positive Energy</p>
+            </div>
+            <div class="rounded-2xl bg-cream-200/80 border border-sage-900/10 p-4">
+              <span class="text-[10px] font-semibold uppercase tracking-[0.2em] text-sage-700 block">Helical Foundations</span>
+              <p class="font-serif text-xl sm:text-2xl font-semibold text-sage-950 mt-1">Zero-Footprint Architecture</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 2: OUR MISSION (Deep Sage #2A3B32 / #1D2923 Card, Warm Cream #F5EFE6 Text) -->
+        <article class="group rounded-3xl bg-sage-900 text-cream-100 p-8 sm:p-11 lg:p-12 shadow-cream-glow border border-cream-100/20 hover:border-cream-100/45 transition-all duration-500 hover:-translate-y-1.5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-4 mb-8">
+              <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-cream-100/10 border border-cream-100/15 text-cream-200">
+                <span class="w-1.5 h-1.5 rounded-full bg-sage-500"></span>
+                <span class="text-[11px] font-semibold uppercase tracking-[0.24em]">02 • Daily Purpose</span>
+              </div>
+              <!-- Custom SVG Mountain Peak Icon Badge -->
+              <div class="w-13 h-13 p-3 rounded-2xl bg-cream-100 text-sage-950 flex items-center justify-center transition-transform duration-500 group-hover:scale-105 group-hover:-rotate-3">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 20h18L14.5 9.5l-3.5 5-2.5-3.5L3 20z" />
+                  <circle cx="17.5" cy="6.5" r="2" />
+                </svg>
+              </div>
+            </div>
+
+            <span class="text-xs font-semibold uppercase tracking-[0.22em] text-sage-400 block mb-2">Our Mission</span>
+            <h3 class="font-serif text-3xl sm:text-4xl lg:text-[2.7rem] font-normal text-cream-100 leading-[1.12] mb-5">
+              Crafting Soulful, Off-Grid Retreats in Untouched Wilderness
+            </h3>
+
+            <p class="text-cream-200/85 text-sm sm:text-base font-light leading-relaxed mb-8">
+              Our mission is to design, restore, and steward warm timber-and-glass retreats where modern luxury coexists peacefully with ancient forests—inviting travelers to slow down, gather around cedar hearths, and reconnect with nature.
+            </p>
+          </div>
+
+          <!-- Two Structured Badges -->
+          <div class="pt-6 border-t border-cream-100/15 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="rounded-2xl bg-sage-950/75 border border-cream-100/15 p-4">
+              <span class="text-[10px] font-semibold uppercase tracking-[0.2em] text-sage-400 block">Regional Craft</span>
+              <p class="font-serif text-xl sm:text-2xl text-cream-100 mt-1">Locally Milled Timber</p>
+            </div>
+            <div class="rounded-2xl bg-sage-950/75 border border-cream-100/15 p-4">
+              <span class="text-[10px] font-semibold uppercase tracking-[0.2em] text-sage-400 block">Curated Care</span>
+              <p class="font-serif text-xl sm:text-2xl text-cream-100 mt-1">Tailored Alpine Stays</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. CORE PILLARS & HERITAGE CARDS (3-CARD GRID) ==================== -->
+  <section id="core-pillars" class="bg-sage-950 text-cream-100 py-20 sm:py-28 px-4 sm:px-8 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto">
+      
+      <!-- Section Heading -->
+      <div class="max-w-3xl mb-14 sm:mb-16">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="text-[11px] font-semibold uppercase tracking-[0.26em] text-sage-400">Foundational Values</span>
+          <span class="h-px w-12 bg-sage-500/50"></span>
+        </div>
+        <h2 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-cream-100 leading-[1.1]">
+          Core Pillars &amp; Heritage
+        </h2>
+        <p class="text-cream-200/80 text-sm sm:text-base font-light leading-relaxed mt-4">
+          Three enduring principles guide every sanctuary we build, every forest ridge we protect, and every guest journey we curate.
+        </p>
+      </div>
+
+      <!-- 3-Card Alternating Cream & Sage Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-7 sm:gap-8">
+        
+        <!-- Card 1 (Warm Cream): Architectural Harmony -->
+        <div class="group rounded-3xl bg-cream-100 text-sage-950 p-8 sm:p-9 border border-cream-200 shadow-cream-glow transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-7">
+              <span class="text-[11px] font-semibold uppercase tracking-[0.24em] text-sage-700">Pillar I</span>
+              <div class="w-12 h-12 rounded-2xl bg-sage-950 text-cream-100 flex items-center justify-center transition-transform duration-300 group-hover:scale-110">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                </svg>
+              </div>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-sage-950 mb-4">
+              Architectural Harmony
+            </h3>
+            <p class="text-sm text-sage-900/85 font-light leading-relaxed mb-6">
+              Biophilic A-frame and glass sanctuaries built organically around existing pines and granite ridges—allowing natural light, cedar warmth, and mountain mist to shape every room.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-sage-950/15 flex items-center justify-between text-xs font-semibold uppercase tracking-[0.18em] text-sage-800">
+            <span>Biophilic A-Frames</span>
+            <span class="transition-transform duration-300 group-hover:translate-x-1.5">→</span>
+          </div>
+        </div>
+
+        <!-- Card 2 (Deep Sage): Regenerative Stewardship -->
+        <div class="group rounded-3xl bg-sage-900 text-cream-100 p-8 sm:p-9 border border-cream-100/20 hover:border-cream-100/50 shadow-cream-glow transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-7">
+              <span class="text-[11px] font-semibold uppercase tracking-[0.24em] text-sage-400">Pillar II</span>
+              <div class="w-12 h-12 rounded-2xl bg-cream-100 text-sage-950 flex items-center justify-center transition-transform duration-300 group-hover:scale-110">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+              </div>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-normal text-cream-100 mb-4">
+              Regenerative Stewardship
+            </h3>
+            <p class="text-sm text-cream-200/85 font-light leading-relaxed mb-6">
+              Replanting 50 native alpine trees for every guest stay and actively preserving over 4,200+ acres of high-altitude watershed, wildlife corridors, and old-growth timberland.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-cream-100/15 flex items-center justify-between text-xs font-semibold uppercase tracking-[0.18em] text-cream-200">
+            <span>4,200+ Acres Protected</span>
+            <span class="transition-transform duration-300 group-hover:translate-x-1.5">→</span>
+          </div>
+        </div>
+
+        <!-- Card 3 (Warm Cream): Bespoke Alpine Hospitality -->
+        <div class="group rounded-3xl bg-cream-100 text-sage-950 p-8 sm:p-9 border border-cream-200 shadow-cream-glow transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-7">
+              <span class="text-[11px] font-semibold uppercase tracking-[0.24em] text-sage-700">Pillar III</span>
+              <div class="w-12 h-12 rounded-2xl bg-sage-950 text-cream-100 flex items-center justify-center transition-transform duration-300 group-hover:scale-110">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                </svg>
+              </div>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-sage-950 mb-4">
+              Bespoke Alpine Hospitality
+            </h3>
+            <p class="text-sm text-sage-900/85 font-light leading-relaxed mb-6">
+              Private naturalist trail guides, locally foraged mountain dining, wood-fired cedar saunas, and unhurried dark-sky stargazing rituals tailored around your rhythm.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-sage-950/15 flex items-center justify-between text-xs font-semibold uppercase tracking-[0.18em] text-sage-800">
+            <span>Tailored Mountain Rituals</span>
+            <span class="transition-transform duration-300 group-hover:translate-x-1.5">→</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. WHY GUESTS CHOOSE ALPINE ASCENTS (CREAM HIGHLIGHT CARD + IMAGE) ==================== -->
+  <section class="bg-sage-900 text-cream-100 py-20 sm:py-28 px-4 sm:px-8 border-t border-cream-100/10">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        
+        <!-- Left Warm Cream Highlight Card -->
+        <div class="lg:col-span-6 rounded-3xl bg-cream-100 text-sage-950 p-8 sm:p-12 shadow-cream-glow flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-semibold uppercase tracking-[0.24em] text-sage-700 block mb-3">The Alpine Ascents Standard</span>
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-[2.85rem] font-medium text-sage-950 leading-[1.12] mb-8">
+              Why Guests Choose<br />Alpine Ascents
+            </h2>
+
+            <div class="space-y-5">
+              <!-- Row 1: Carefully Selected Homes -->
+              <div class="flex items-start gap-4 p-4 rounded-2xl bg-cream-200/70 border border-sage-950/10 transition hover:bg-cream-200">
+                <div class="w-11 h-11 rounded-2xl bg-sage-950 text-cream-100 flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-serif text-xl sm:text-2xl font-semibold text-sage-950">Carefully Selected Homes</h3>
+                  <p class="text-xs sm:text-sm text-sage-900/85 leading-relaxed mt-1">
+                    Fewer than 4% of reviewed properties join our collection—each vetted for architectural soul, tactile natural materials, and effortless warmth.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Row 2: Unmatched Locations -->
+              <div class="flex items-start gap-4 p-4 rounded-2xl bg-cream-200/70 border border-sage-950/10 transition hover:bg-cream-200">
+                <div class="w-11 h-11 rounded-2xl bg-sage-950 text-cream-100 flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-serif text-xl sm:text-2xl font-semibold text-sage-950">Unmatched Locations</h3>
+                  <p class="text-xs sm:text-sm text-sage-900/85 leading-relaxed mt-1">
+                    From secluded Nordic-style lakeside docks to high-altitude ridge cabins, our sanctuaries sit directly beside untouched forests and water.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Row 3: Personalized Experience -->
+              <div class="flex items-start gap-4 p-4 rounded-2xl bg-cream-200/70 border border-sage-950/10 transition hover:bg-cream-200">
+                <div class="w-11 h-11 rounded-2xl bg-sage-950 text-cream-100 flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-serif text-xl sm:text-2xl font-semibold text-sage-950">Personalized Experience</h3>
+                  <p class="text-xs sm:text-sm text-sage-900/85 leading-relaxed mt-1">
+                    Our dedicated mountain hosts tailor every stay—from stocked organic pantries upon arrival to private guided backcountry trails.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Card: Alpine Lakeside Cabin -->
+        <div class="lg:col-span-6 relative rounded-3xl overflow-hidden min-h-[440px] sm:min-h-[540px] shadow-cream-glow group">
+          <img
+            src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1400&q=85"
+            onerror="this.src='https://placehold.co/900x1000/3E5649/F5EFE6?text=Lakeside+A-Frame+Sanctuary'"
+            alt="Warm glowing A-frame cabin beside a tranquil mountain lake"
+            class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-sage-950/85 via-sage-950/20 to-transparent"></div>
+          
+          <div class="absolute bottom-6 left-6 right-6 sm:bottom-8 sm:left-8 sm:right-8 rounded-2xl bg-sage-950/80 backdrop-blur-md border border-cream-100/20 p-5 sm:p-6 flex items-center justify-between gap-4">
+            <div>
+              <span class="text-[10px] uppercase tracking-[0.22em] text-sage-400 block">Signature Sanctuary</span>
+              <p class="font-serif text-xl sm:text-2xl text-cream-100 mt-0.5">The Mirror Lake A-Frame, Adirondacks</p>
+              <p class="text-xs text-cream-200/75 mt-1">Hand-milled cedar &amp; triple-pane panoramic glass</p>
+            </div>
+            <button onclick="openBookingModal()" class="w-11 h-11 rounded-full bg-cream-100 text-sage-950 flex items-center justify-center shrink-0 hover:bg-cream-200 transition shadow-md" aria-label="Inquire about sanctuary">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. INTERACTIVE OUR HISTORY TIMELINE (2012 – 2026) ==================== -->
+  <section id="history" class="bg-cream-100 text-sage-950 py-20 sm:py-28 px-4 sm:px-8 relative">
+    <div class="max-w-7xl mx-auto">
+      
+      <!-- Section Heading -->
+      <div class="max-w-3xl mb-12 sm:mb-16">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="text-[11px] font-semibold uppercase tracking-[0.26em] text-sage-800">Our Heritage</span>
+          <span class="h-px w-12 bg-sage-800/40"></span>
+        </div>
+        <h2 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-sage-950 leading-[1.1]">
+          Our History Through the Years
+        </h2>
+        <p class="text-sage-900/80 text-sm sm:text-base font-light leading-relaxed mt-4">
+          From a single hand-restored timber A-frame in Lake Placid to an international collection of regenerative wilderness sanctuaries. Select a year to explore each chapter.
+        </p>
+      </div>
+
+      <!-- Interactive Year Selector Tabs (2012, 2015, 2019, 2023, 2026) -->
+      <div class="relative mb-10">
+        <div class="hidden md:block absolute top-1/2 left-0 right-0 h-px bg-sage-950/15 -translate-y-1/2 z-0"></div>
+
+        <div class="relative z-10 flex md:grid md:grid-cols-5 gap-3 sm:gap-4 overflow-x-auto no-scrollbar pb-2">
+          <!-- 2012 -->
+          <button onclick="setTimelineYear(0)" id="year-btn-0" class="year-btn shrink-0 min-w-[145px] md:min-w-0 rounded-2xl p-4 sm:p-5 text-left transition-all duration-300 bg-sage-950 text-cream-100 shadow-lg border border-sage-950">
+            <span class="text-[10px] uppercase tracking-[0.2em] text-sage-400 block">Chapter I</span>
+            <span class="font-serif text-3xl sm:text-4xl font-semibold block mt-0.5">2012</span>
+            <span class="text-xs text-cream-200/85 line-clamp-1 mt-1">First A-Frame Cabin</span>
+          </button>
+
+          <!-- 2015 -->
+          <button onclick="setTimelineYear(1)" id="year-btn-1" class="year-btn shrink-0 min-w-[145px] md:min-w-0 rounded-2xl p-4 sm:p-5 text-left transition-all duration-300 bg-cream-200/80 hover:bg-cream-200 text-sage-950 border border-sage-950/15">
+            <span class="text-[10px] uppercase tracking-[0.2em] text-sage-700 block">Chapter II</span>
+            <span class="font-serif text-3xl sm:text-4xl font-semibold block mt-0.5">2015</span>
+            <span class="text-xs text-sage-900/80 line-clamp-1 mt-1">Alpine Ridges</span>
+          </button>
+
+          <!-- 2019 -->
+          <button onclick="setTimelineYear(2)" id="year-btn-2" class="year-btn shrink-0 min-w-[145px] md:min-w-0 rounded-2xl p-4 sm:p-5 text-left transition-all duration-300 bg-cream-200/80 hover:bg-cream-200 text-sage-950 border border-sage-950/15">
+            <span class="text-[10px] uppercase tracking-[0.2em] text-sage-700 block">Chapter III</span>
+            <span class="font-serif text-3xl sm:text-4xl font-semibold block mt-0.5">2019</span>
+            <span class="text-xs text-sage-900/80 line-clamp-1 mt-1">Solar &amp; Timber Charter</span>
+          </button>
+
+          <!-- 2023 -->
+          <button onclick="setTimelineYear(3)" id="year-btn-3" class="year-btn shrink-0 min-w-[145px] md:min-w-0 rounded-2xl p-4 sm:p-5 text-left transition-all duration-300 bg-cream-200/80 hover:bg-cream-200 text-sage-950 border border-sage-950/15">
+            <span class="text-[10px] uppercase tracking-[0.2em] text-sage-700 block">Chapter IV</span>
+            <span class="font-serif text-3xl sm:text-4xl font-semibold block mt-0.5">2023</span>
+            <span class="text-xs text-sage-900/80 line-clamp-1 mt-1">25,000+ Guests</span>
+          </button>
+
+          <!-- 2026 -->
+          <button onclick="setTimelineYear(4)" id="year-btn-4" class="year-btn shrink-0 min-w-[145px] md:min-w-0 rounded-2xl p-4 sm:p-5 text-left transition-all duration-300 bg-cream-200/80 hover:bg-cream-200 text-sage-950 border border-sage-950/15">
+            <span class="text-[10px] uppercase tracking-[0.2em] text-sage-700 block">Chapter V</span>
+            <span class="font-serif text-3xl sm:text-4xl font-semibold block mt-0.5">2026</span>
+            <span class="text-xs text-sage-900/80 line-clamp-1 mt-1">Global Collection</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Featured Heritage Story Card -->
+      <div id="timeline-card" class="rounded-3xl bg-sage-900 text-cream-100 overflow-hidden shadow-soft border border-sage-800">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          
+          <!-- Milestone Photo -->
+          <div class="lg:col-span-6 relative min-h-[320px] sm:min-h-[440px] overflow-hidden">
+            <img
+              id="timeline-image"
+              src="https://images.unsplash.com/photo-1542718610-a1d656d1884c?auto=format&fit=crop&w=1400&q=85"
+              onerror="this.src='https://placehold.co/1000x800/2A3B32/F5EFE6?text=Alpine+Ascents+Heritage'"
+              alt="Historical milestone at Alpine Ascents"
+              class="w-full h-full object-cover object-center transition-all duration-700"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-sage-950/75 via-transparent to-transparent"></div>
+            <div class="absolute top-6 left-6 px-4 py-1.5 rounded-full bg-sage-950/80 backdrop-blur-md border border-cream-100/20 text-xs font-medium text-cream-100">
+              <span id="timeline-location">Lake Placid, New York</span>
+            </div>
+          </div>
+
+          <!-- Milestone Narrative -->
+          <div id="timeline-details" class="lg:col-span-6 p-8 sm:p-12 lg:p-14 flex flex-col justify-between timeline-content-fade">
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-4">
+                <span id="timeline-badge" class="text-xs font-semibold uppercase tracking-[0.24em] text-sage-400">2012 • The Beginning</span>
+                <span id="timeline-counter" class="text-xs text-cream-200/60 font-mono">01 / 05</span>
+              </div>
+
+              <h3 id="timeline-title" class="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal text-cream-100 leading-[1.12] mb-5">
+                The First A-Frame in Lake Placid
+              </h3>
+
+              <p id="timeline-description" class="text-cream-200/85 text-sm sm:text-base font-light leading-relaxed mb-8">
+                Founders Clara and Julian Vance restored a weathered 1968 cedar A-frame overlooking Mirror Lake. Armed with local hemlock timber, hand-forged ironwork, and a vision for unhurried alpine living, they welcomed their very first winter guests.
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-6 border-t border-cream-100/15">
+                <div class="rounded-2xl bg-sage-950/65 p-4 border border-cream-100/10">
+                  <span class="text-[10px] uppercase tracking-[0.2em] text-sage-400 block">Architectural Focus</span>
+                  <p id="timeline-arch" class="text-sm text-cream-100 font-medium mt-1">Reclaimed Adirondack Hemlock &amp; Steep Gable Glass</p>
+                </div>
+                <div class="rounded-2xl bg-sage-950/65 p-4 border border-cream-100/10">
+                  <span class="text-[10px] uppercase tracking-[0.2em] text-sage-400 block">Milestone Impact</span>
+                  <p id="timeline-impact" class="text-sm text-cream-100 font-medium mt-1">98% First-Year Occupancy &amp; Guest Fellowship</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Prev / Next Navigation Controls -->
+            <div class="flex items-center justify-between mt-8 pt-6 border-t border-cream-100/10">
+              <button onclick="prevTimeline()" class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-cream-200/80 hover:text-cream-100 transition py-2">
+                <span>← Previous Era</span>
+              </button>
+              <button onclick="nextTimeline()" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-cream-100 text-sage-950 text-xs font-semibold tracking-wide hover:bg-cream-200 transition">
+                <span>Next Era →</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 7. DEEP SAGE GREEN FOOTER ==================== -->
+  <footer id="footer" class="bg-sage-950 text-cream-100 border-t border-cream-100/15 pt-16 pb-12 px-4 sm:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-cream-100/15">
+        
+        <!-- Brand Lockup Column -->
+        <div class="md:col-span-5">
+          <div class="flex flex-col items-start mb-4">
+            <div class="flex items-center gap-3">
+              <svg class="w-7 h-5 text-cream-100 shrink-0" viewBox="0 0 36 26" fill="currentColor" aria-hidden="true">
+                <circle cx="27.5" cy="5.5" r="3" />
+                <path d="M1.5 23.5L11.2 7.8C12.1 6.4 14.1 6.4 15 7.8L19.6 15.2L22.6 11.4C23.5 10.3 25.2 10.3 26.1 11.5L34.5 23.5C35.1 24.4 34.5 25.5 33.4 25.5H2.6C1.5 25.5 0.9 24.4 1.5 23.5Z" />
+              </svg>
+              <span class="font-sans text-lg font-medium uppercase tracking-[0.26em] text-cream-100 leading-none">
+                ALPINE ASCENTS
+              </span>
+            </div>
+            <span class="font-sans text-[9px] font-normal uppercase tracking-[0.36em] text-sage-400 mt-1.5 pl-0.5">
+              MOUNTAIN ESCAPES
+            </span>
+          </div>
+          <p class="text-xs sm:text-sm font-light leading-relaxed max-w-sm text-cream-200/80">
+            Architectural nature retreats crafted in sage timber, stone, and glass. Restoring the bond between modern stillness and wild landscapes since 2012.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="md:col-span-3">
+          <h4 class="text-xs font-semibold uppercase tracking-[0.22em] text-cream-100 mb-4">Explore</h4>
+          <ul class="space-y-2.5 text-xs sm:text-sm font-light text-cream-200/80">
+            <li><a href="#top" class="hover:text-cream-100 transition">About &amp; Heritage</a></li>
+            <li><a href="#vision-mission" class="hover:text-cream-100 transition">Our Vision &amp; Mission</a></li>
+            <li><a href="#core-pillars" class="hover:text-cream-100 transition">Core Pillars</a></li>
+            <li><a href="#history" class="hover:text-cream-100 transition">Our History (2012–2026)</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter Signup -->
+        <div class="md:col-span-4">
+          <h4 class="text-xs font-semibold uppercase tracking-[0.22em] text-cream-100 mb-4">Alpine Dispatch</h4>
+          <p class="text-xs sm:text-sm font-light text-cream-200/80 mb-4">
+            Receive seasonal sanctuary releases, architectural notes, and private wilderness invitations.
+          </p>
+          <form onsubmit="handleNewsletterSubmit(event)" class="flex items-center gap-2">
+            <input
+              type="email"
+              required
+              placeholder="Enter your email"
+              class="w-full rounded-full bg-sage-900 border border-cream-100/20 px-4 py-2.5 text-xs sm:text-sm text-cream-100 placeholder:text-sage-400 focus:outline-none focus:border-cream-100"
+            />
+            <button type="submit" class="px-5 py-2.5 rounded-full bg-cream-100 hover:bg-cream-200 text-sage-950 text-xs font-semibold tracking-wide transition shrink-0">
+              Join
+            </button>
+          </form>
+          <p id="newsletter-feedback" class="hidden text-xs text-sage-400 mt-2.5">
+            Welcome to the Alpine Dispatch. Watch your inbox for our next seasonal journal.
+          </p>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream-200/60">
+        <p>© 2026 Alpine Ascents — Mountain Escapes. All rights reserved.</p>
+        <div class="flex items-center gap-6">
+          <a href="#vision-mission" class="hover:text-cream-100 transition">Privacy Policy</a>
+          <a href="#history" class="hover:text-cream-100 transition">Terms of Stay</a>
+          <a href="#core-pillars" class="hover:text-cream-100 transition">Sustainability Charter</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 8. INTERACTIVE "PLAN YOUR ESCAPE" MODAL ==================== -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-sage-950/80 backdrop-blur-md p-4">
+    <div class="relative w-full max-w-lg rounded-3xl bg-cream-100 text-sage-950 p-7 sm:p-9 shadow-2xl border border-cream-200">
+      <button onclick="closeBookingModal()" aria-label="Close modal" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-sage-950/10 hover:bg-sage-950/20 text-sage-950 flex items-center justify-center transition">
+        ✕
+      </button>
+
+      <span class="text-[10px] font-semibold uppercase tracking-[0.24em] text-sage-700 block mb-2">Reserve Your Sanctuary</span>
+      <h3 class="font-serif text-3xl sm:text-4xl font-medium text-sage-950 mb-2">Plan Your Escape</h3>
+      <p class="text-xs sm:text-sm text-sage-900/80 mb-6">Select your preferred mountain sanctuary and dates to check private availability.</p>
+
+      <form id="booking-form" onsubmit="handleBookingSubmit(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-medium text-sage-950 mb-1.5">Sanctuary Region</label>
+          <select class="w-full rounded-2xl bg-cream-50 border border-sage-950/20 px-4 py-3 text-sm text-sage-950 focus:outline-none focus:border-sage-800">
+            <option>Lakeside Cabin — Lake Placid, NY</option>
+            <option>Alpine Ridge A-Frame — Banff, Canada</option>
+            <option>Nordic Pine Sanctuary — Voss, Norway</option>
+            <option>Misty Valley Glasshouse — Olympic Peninsula, WA</option>
+          </select>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-medium text-sage-950 mb-1.5">Check-In</label>
+            <input type="date" required class="w-full rounded-2xl bg-cream-50 border border-sage-950/20 px-3.5 py-2.5 text-sm text-sage-950 focus:outline-none focus:border-sage-800" />
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-sage-950 mb-1.5">Guests</label>
+            <select class="w-full rounded-2xl bg-cream-50 border border-sage-950/20 px-3.5 py-2.5 text-sm text-sage-950 focus:outline-none focus:border-sage-800">
+              <option>2 Guests (Couple)</option>
+              <option>4 Guests (Small Group)</option>
+              <option>6 Guests (Full A-Frame)</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="booking-feedback" class="hidden rounded-2xl bg-sage-900 text-cream-100 p-4 text-xs leading-relaxed">
+          Thank you. Our alpine concierge has noted your dates and prepared private availability options for your stay.
+        </div>
+
+        <button type="submit" class="w-full py-3.5 rounded-full bg-sage-950 hover:bg-sage-800 text-cream-100 text-sm font-semibold tracking-wide transition shadow-md mt-2">
+          Check Sanctuary Availability
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT INTERACTIVITY ==================== -->
+  <script>
+    // 1. Interactive History Timeline Data (2012 - 2026)
+    const milestones = [
+      {
+        year: "2012",
+        badge: "2012 • The Beginning",
+        counter: "01 / 05",
+        location: "Lake Placid, New York",
+        title: "The First A-Frame in Lake Placid",
+        description: "Founders Clara and Julian Vance restored a weathered 1968 cedar A-frame overlooking Mirror Lake. Armed with local hemlock timber, hand-forged ironwork, and a vision for unhurried alpine living, they welcomed their very first winter guests.",
+        arch: "Reclaimed Adirondack Hemlock & Steep Gable Glass",
+        impact: "98% First-Year Occupancy & Guest Fellowship",
+        image: "https://images.unsplash.com/photo-1542718610-a1d656d1884c?auto=format&fit=crop&w=1400&q=85"
+      },
+      {
+        year: "2015",
+        badge: "2015 • Alpine Expansion",
+        counter: "02 / 05",
+        location: "Pacific Northwest & Rockies",
+        title: "Expanding Across Alpine Ridges",
+        description: "Following heartfelt word-of-mouth from returning travelers, Alpine Ascents expanded to 25 curated mountain and lakeside retreats across Washington, Montana, and Vermont—each chosen for dramatic solitude.",
+        arch: "Cantilevered Cedar Decks & Hearth-Centered Floorplans",
+        impact: "25 Iconic Sanctuaries Across 6 Mountain Ranges",
+        image: "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1400&q=85"
+      },
+      {
+        year: "2019",
+        badge: "2019 • Ecological Standard",
+        counter: "03 / 05",
+        location: "North America & Scandinavia",
+        title: "Solar & Timber Regenerative Charter",
+        description: "We introduced the Alpine Ascents Green Charter: mandating 100% solar-assisted micro-grids, rainwater harvesting, zero-VOC natural oils, and locally sourced FSC-certified timber for every new sanctuary.",
+        arch: "Off-Grid Solar Roofs & Helical Low-Impact Piers",
+        impact: "Carbon-Neutral Operations Across Entire Portfolio",
+        image: "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1400&q=85"
+      },
+      {
+        year: "2023",
+        badge: "2023 • Bespoke Hospitality",
+        counter: "04 / 05",
+        location: "25,000 Guests Welcomed",
+        title: "25,000+ Guests & Wilderness Rituals",
+        description: "Celebrating our 25,000th guest milestone, we launched Alpine Ascents Experiences—connecting travelers with private fireside chefs, foraging naturalists, lakeside cedar saunas, and guided alpine treks.",
+        arch: "Wood-Fired Barrel Saunas & Stargazing Pavilions",
+        impact: "4.94 Average Guest Rating Across 18,000+ Reviews",
+        image: "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1400&q=85"
+      },
+      {
+        year: "2026",
+        badge: "2026 • Today & Beyond",
+        counter: "05 / 05",
+        location: "Global Sanctuary Collection",
+        title: "120+ Iconic Retreats Worldwide",
+        description: "Today, Alpine Ascents stewards over 120 architectural sanctuaries from the Canadian Rockies to the Norwegian fjords—remaining fiercely devoted to our founding promise: quiet luxury rooted in nature.",
+        arch: "Next-Generation Passive Timber & Panoramic Glass",
+        impact: "50,000+ Native Alpine Trees Planted With Guests",
+        image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1400&q=85"
+      }
+    ];
+
+    let currentTimelineIndex = 0;
+
+    function setTimelineYear(index) {
+      currentTimelineIndex = index;
+      const item = milestones[index];
+
+      document.querySelectorAll('.year-btn').forEach((btn, i) => {
+        if (i === index) {
+          btn.className = 'year-btn shrink-0 min-w-[145px] md:min-w-0 rounded-2xl p-4 sm:p-5 text-left transition-all duration-300 bg-sage-950 text-cream-100 shadow-lg border border-sage-950 scale-[1.02]';
+          btn.querySelector('span:first-child').className = 'text-[10px] uppercase tracking-[0.2em] text-sage-400 block';
+          btn.querySelector('span:last-child').className = 'text-xs text-cream-200/85 line-clamp-1 mt-1';
+        } else {
+          btn.className = 'year-btn shrink-0 min-w-[145px] md:min-w-0 rounded-2xl p-4 sm:p-5 text-left transition-all duration-300 bg-cream-200/80 hover:bg-cream-200 text-sage-950 border border-sage-950/15';
+          btn.querySelector('span:first-child').className = 'text-[10px] uppercase tracking-[0.2em] text-sage-700 block';
+          btn.querySelector('span:last-child').className = 'text-xs text-sage-900/80 line-clamp-1 mt-1';
+        }
+      });
+
+      const detailsContainer = document.getElementById('timeline-details');
+      detailsContainer.classList.remove('timeline-content-fade');
+      void detailsContainer.offsetWidth;
+      detailsContainer.classList.add('timeline-content-fade');
+
+      document.getElementById('timeline-badge').textContent = item.badge;
+      document.getElementById('timeline-counter').textContent = item.counter;
+      document.getElementById('timeline-location').textContent = item.location;
+      document.getElementById('timeline-title').textContent = item.title;
+      document.getElementById('timeline-description').textContent = item.description;
+      document.getElementById('timeline-arch').textContent = item.arch;
+      document.getElementById('timeline-impact').textContent = item.impact;
+      document.getElementById('timeline-image').src = item.image;
+    }
+
+    function nextTimeline() {
+      setTimelineYear((currentTimelineIndex + 1) % milestones.length);
+    }
+
+    function prevTimeline() {
+      setTimelineYear((currentTimelineIndex - 1 + milestones.length) % milestones.length);
+    }
+
+    // 2. Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+    }
+
+    // 3. Booking Modal Controls
+    const bookingModal = document.getElementById('booking-modal');
+    const bookingFeedback = document.getElementById('booking-feedback');
+
+    function openBookingModal() {
+      bookingFeedback.classList.add('hidden');
+      bookingModal.classList.remove('hidden');
+      bookingModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeBookingModal() {
+      bookingModal.classList.add('hidden');
+      bookingModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function handleBookingSubmit(event) {
+      event.preventDefault();
+      bookingFeedback.classList.remove('hidden');
+    }
+
+    bookingModal.addEventListener('click', (e) => {
+      if (e.target === bookingModal) closeBookingModal();
+    });
+
+    // 4. Newsletter Form Feedback
+    function handleNewsletterSubmit(event) {
+      event.preventDefault();
+      document.getElementById('newsletter-feedback').classList.remove('hidden');
+    }
+
+    // 5. Transparent-to-Sage Header Transition on Scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 40) {
+        navbar.classList.remove('bg-transparent', 'border-transparent');
+        navbar.classList.add('bg-sage-950/90', 'backdrop-blur-md', 'border-cream-100/15', 'shadow-lg');
+      } else {
+        navbar.classList.add('bg-transparent', 'border-transparent');
+        navbar.classList.remove('bg-sage-950/90', 'backdrop-blur-md', 'border-cream-100/15', 'shadow-lg');
+      }
+    });
+  </script>
+</body>
+</html>
